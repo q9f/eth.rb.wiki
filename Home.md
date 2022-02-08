@@ -22,3 +22,9 @@ All examples in this wiki use this console for the sake of simplicity.
 * [[Checksummed Addresses]] (EIP-55)
 * [[RPC-Client]] (HTTP, HTTPS, IPC)
 * [[Transactions]] (Type 0, 1, and 2)
+
+Note, that this wiki only covers `eth` of version `~> 0.5` and later.
+
+```ruby
+spec.add_dependency "eth", "~> 0.5"
+```
