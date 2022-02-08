@@ -1,0 +1,20 @@
+Welcome to the eth.rb wiki! We'll try to use this space to explore some usage examples of the Ethereum Ruby gem.
+
+> A straightforward library to build, sign, and broadcast Ethereum transactions. It allows the separation of key and node management. Sign transactions and handle keys anywhere you can run Ruby and broadcast transactions through any local or remote node. Sign messages and recover signatures for authentication.
+
+Want to fiddle around? Download the gem and run [`bin/console`](https://github.com/q9f/eth.rb/blob/main/bin/console) which loads the `eth` gem from a local path and includes the entire `Eth::` namespace in a Pry console.
+
+```shell
+#!/usr/bin/env ruby
+
+# use the local version of the code instead of a globally installed gem
+$LOAD_PATH.unshift File.expand_path("../../lib", __FILE__)
+require "eth"
+include Eth
+
+require "pry"
+Pry.start
+```
+
+All examples in this wiki use this console for the sake of simplicity.
+* Account Management
