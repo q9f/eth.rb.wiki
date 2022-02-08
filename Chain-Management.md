@@ -1,4 +1,4 @@
-The `Eth::Chain` module provides some convenience for management various chains and replay protection (EIP-155).
+The `Eth::Chain` module provides some convenience for management of various chains and replay protection (EIP-155).
 
 ```ruby
 chain_id = Eth::Chain::OPTIMISM
