@@ -20,4 +20,5 @@ All examples in this wiki use this console for the sake of simplicity.
 * [[Account Management]] (Secp256k1)
 * [[Chain Management]] (EIP-155)
 * [[Checksummed Addresses]] (EIP-55)
+* [[RPC-Client]] (HTTP, HTTPS, IPC)
 * [[Transactions]] (Type 0, 1, and 2)
