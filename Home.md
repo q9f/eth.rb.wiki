@@ -23,8 +23,30 @@ All examples in this wiki use this console for the sake of simplicity.
 * [[RPC-Client]] (HTTP, HTTPS, IPC)
 * [[Transactions]] (Type 0, 1, and 2)
 
-Note, that this wiki only covers `eth` of version `~> 0.5` and later.
+Note, that this wiki only covers `eth` of version `~> 0.5` and later. You can install it from Rubygems with `gem install eth` and add it to your project.
+
+Gemspec:
 
 ```ruby
 spec.add_dependency "eth", "~> 0.5"
 ```
+
+Gemfile:
+
+```ruby
+gem "eth", "~> 0.5"
+```
+
+Require:
+
+```ruby
+require "eth"
+```
+
+Include (optional):
+
+```ruby
+include Eth
+```
+
+Happy hacking. We have an informal Telegram community at [@ruby_eth](https://t.me/ruby_eth) if you want to contribute or face any issues.
