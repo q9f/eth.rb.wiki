@@ -4,7 +4,7 @@ Welcome to the eth.rb wiki! We'll try to use this space to explore some usage ex
 
 Want to fiddle around? Download the gem and run [`bin/console`](https://github.com/q9f/eth.rb/blob/main/bin/console) which loads the `eth` gem from a local path and includes the entire `Eth::` namespace in a Pry console.
 
-```shell
+```ruby
 #!/usr/bin/env ruby
 
 # use the local version of the code instead of a globally installed gem
