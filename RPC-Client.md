@@ -52,6 +52,6 @@ geth.txpool_inspect
 
 And so on... Note, that the `Eth::Client` does not know which APIs are actually available and enabled by the connected endpoint. Additional logic will be required to deal with `IOError`s.
 
-For an overview of all natively supported `::API` methods, see [API documentation](https://q9f.github.io/eth.rb/Eth/Api.html). not that CamelCase methods will be converted to and exposed as `snake_case`, e.g., `eth_blockNumber` is `eth_block_number`.
+For an overview of all natively supported `::API` methods, see [API documentation](https://q9f.github.io/eth.rb/Eth/Api.html). Note that CamelCase methods will be converted to and exposed as `snake_case`, e.g., `eth_blockNumber` is `eth_block_number`.
 
 For the full coverage of the `::Client`, check out the [API documentation](https://q9f.github.io/eth.rb/Eth/Client.html).
