@@ -17,5 +17,6 @@ Pry.start
 ```
 
 All examples in this wiki use this console for the sake of simplicity.
-* [[Account Management]]
-* [[Checksummed Addresses]]
+* [[Account Management]] (Secp256k1)
+* [[Chain Management]] (EIP-155)
+* [[Checksummed Addresses]] (EIP-55)
