@@ -17,4 +17,4 @@ Pry.start
 ```
 
 All examples in this wiki use this console for the sake of simplicity.
-* Account Management
+* [[Account Management]]
