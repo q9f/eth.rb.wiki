@@ -1,0 +1,1 @@
+The `Eth::Chain` module provides some convenience for management various chains and replay protection (EIP-155).
