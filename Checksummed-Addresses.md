@@ -12,7 +12,7 @@ address.valid?
 # => true
 ```
 
-Get the checksummed address string.
+Get the checksummed address string (EIP-55).
 
 ```ruby
 address.to_s
