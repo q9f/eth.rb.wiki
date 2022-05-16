@@ -22,6 +22,8 @@ All examples in this wiki use this console for the sake of simplicity.
 * [[Checksummed Addresses]] (EIP-55)
 * [[RPC-Client]] (HTTP, HTTPS, IPC)
 * [[Transactions]] (Type 0, 1, and 2)
+* [[Solidity Bindings]] (compiler only)
+* [[Smart Contracts]] (compile, deploy, transact, call)
 
 Note, that this wiki only covers `eth` of version `~> 0.5` and later. You can install it from Rubygems with `gem install eth` and add it to your project.
 
