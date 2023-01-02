@@ -1,4 +1,4 @@
-The Ruby Ethereum gem allows to easily handle tokens that implement the ERC20 interface.
+The Ruby Ethereum gem allows to easily handle tokens that implement the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) interface.
 
 ```ruby
 name = "DAI"
